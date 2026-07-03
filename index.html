@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeriShield AI | Fake News Detection Using Machine Learning</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Grid Background Decoration -->
+    <div class="grid-bg"></div>
+    <div class="radial-glow glow-1"></div>
+    <div class="radial-glow glow-2"></div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-shield-halved logo-icon"></i>
+                <span class="logo-text">Veri<span class="highlight">Shield AI</span></span>
+            </a>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#analyze" class="nav-link nav-btn-highlight"><i class="fa-solid fa-magnifying-glass-chart icon-spacing"></i>Analyze News</a></li>
+                    <li><a href="#tech-model" class="nav-link">Technology & Model</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="project-badge">B.Tech CSE Mini Project</div>
+                    <h1 class="hero-title">VeriShield AI <br><span class="gradient-text">Fake News Detection</span></h1>
+                    <h2 class="hero-project-title">Using Machine Learning</h2>
+                    <p class="hero-subtitle">An AI-powered system designed to identify fake and real news using machine learning algorithms.</p>
+                    <div class="hero-actions">
+                        <a href="#about" class="btn btn-secondary">Learn More</a>
+                        <a href="#analyze" class="btn btn-primary"><i class="fa-solid fa-wand-magic-sparkles"></i> Analyze News</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-card-glow"></div>
+                    <div class="hero-illustration">
+                        <div class="illustration-circle circle-outer"></div>
+                        <div class="illustration-circle circle-middle"></div>
+                        <div class="illustration-circle circle-inner"></div>
+                        <div class="cyber-shield">
+                            <i class="fa-solid fa-user-shield central-shield-icon"></i>
+                        </div>
+                        <!-- Floating Graphics Nodes -->
+                        <div class="floating-node node-ai" title="Artificial Intelligence">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+                        <div class="floating-node node-news" title="News Content">
+                            <i class="fa-solid fa-newspaper"></i>
+                        </div>
+                        <div class="floating-node node-cyber" title="Cybersecurity Shield">
+                            <i class="fa-solid fa-lock"></i>
+                        </div>
+                        <div class="floating-node node-ml" title="Machine Learning Network">
+                            <i class="fa-solid fa-diagram-project"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>View Presentation Details</span>
+                <i class="fa-solid fa-chevron-down scroll-arrow"></i>
+            </div>
+        </section>
+
+        <!-- About Section (With Integrated Workflow) -->
+        <section id="about" class="section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">About The Project</h2>
+                    <p class="section-subtitle">A deep dive into the misinformation epidemic, its social consequences, and the mechanics of detection.</p>
+                </div>
+                
+                <!-- About Grid -->
+                <div class="about-grid">
+                    <div class="about-card glass-card">
+                        <div class="card-icon-container">
+                            <i class="fa-solid fa-circle-question"></i>
+                        </div>
+                        <h3>What is Fake News?</h3>
+                        <p>Fake news consists of fabricated stories, rumors, or deliberately distorted facts published under the guise of objective journalism. Created for clickbait revenue, political sabotage, or public deception, it mimics legitimate formatting to bypass initial skepticism.</p>
+                    </div>
+
+                    <div class="about-card glass-card">
+                        <div class="card-icon-container">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                        <h3>Why Detection is Critical</h3>
+                        <p>Misinformation shapes public opinion, compromises democratic integrity, and triggers social unrest. Establishing an automated screening system is vital to secure data integrity, support verified media houses, and buffer communities from viral hostiles.</p>
+                    </div>
+
+                    <div class="about-card glass-card">
+                        <div class="card-icon-container">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <h3>How AI Detects Misinformation</h3>
+                        <p>Artificial Intelligence models evaluate grammatical styling, keyword distributions, and context patterns. By learning the statistical difference in vocabulary frequencies between verified reports and fake claims, algorithms flags suspicious material with high precision.</p>
+                    </div>
+
+                    <div class="about-card glass-card">
+                        <div class="card-icon-container">
+                            <i class="fa-solid fa-people-group"></i>
+                        </div>
+                        <h3>Impact on Society</h3>
+                        <p>Uncontrolled fake news causes institutional distrust, undermines government policies, and creates public panic. AI detection serves as a vital firewall, filtering noise out of social feeds to restore trust and balance in standard information media channels.</p>
+                    </div>
+                </div>
+
+                <!-- Integrated Workflow Infographic -->
+                <div class="about-workflow-container">
+                    <h3 class="workflow-header-title text-center"><i class="fa-solid fa-route icon-spacing"></i>System Workflow Infographic</h3>
+                    <p class="workflow-header-subtitle text-center">The sequential pipeline showing news data movement and preprocessing prior to prediction.</p>
+                    
+                    <div class="workflow-infographic">
+                        <!-- Step 1 -->
+                        <div class="workflow-node" id="wf-step-1">
+                            <div class="workflow-icon-box">
+                                <i class="fa-solid fa-file-signature"></i>
+                            </div>
+                            <h5>1. News Input</h5>
+                            <p>Raw text submitted to workspace.</p>
+                        </div>
+
+                        <div class="workflow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+                        <!-- Step 2 -->
+                        <div class="workflow-node" id="wf-step-2">
+                            <div class="workflow-icon-box">
+                                <i class="fa-solid fa-filter"></i>
+                            </div>
+                            <h5>2. Preprocessing</h5>
+                            <p>HTML strip, tokenization, lowercase map.</p>
+                        </div>
+
+                        <div class="workflow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+                        <!-- Step 3 -->
+                        <div class="workflow-node" id="wf-step-3">
+                            <div class="workflow-icon-box">
+                                <i class="fa-solid fa-hashtag"></i>
+                            </div>
+                            <h5>3. TF-IDF Feature Extraction</h5>
+                            <p>Calculates term frequency relevance vectors.</p>
+                        </div>
+
+                        <div class="workflow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+                        <!-- Step 4 -->
+                        <div class="workflow-node" id="wf-step-4">
+                            <div class="workflow-icon-box">
+                                <i class="fa-solid fa-circle-nodes"></i>
+                            </div>
+                            <h5>4. ML Model</h5>
+                            <p>Matches weights against learned classifiers.</p>
+                        </div>
+
+                        <div class="workflow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+                        <!-- Step 5 -->
+                        <div class="workflow-node" id="wf-step-5">
+                            <div class="workflow-icon-box">
+                                <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            </div>
+                            <h5>5. Prediction</h5>
+                            <p>Computes mathematical verdict odds.</p>
+                        </div>
+
+                        <div class="workflow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+
+                        <!-- Step 6 -->
+                        <div class="workflow-node" id="wf-step-6">
+                            <div class="workflow-icon-box">
+                                <i class="fa-solid fa-square-check"></i>
+                            </div>
+                            <h5>6. Result</h5>
+                            <p>Renders final FAKE / REAL dashboard.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="section-padding alt-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">System Features</h2>
+                    <p class="section-subtitle">Modern system parameters designed to analyze credibility, provide visual graphs, and generate outputs.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card glass-card">
+                        <i class="fa-solid fa-microchip feature-icon"></i>
+                        <h4>AI-Powered Detection</h4>
+                        <p>Processes raw text patterns against optimized machine learning weights to classify information integrity.</p>
+                    </div>
+                    <div class="feature-card glass-card">
+                        <i class="fa-solid fa-bolt feature-icon"></i>
+                        <h4>Real-Time Analysis</h4>
+                        <p>Executes classification vectors instantly, offering fast detection of stories and statements.</p>
+                    </div>
+                    <div class="feature-card glass-card">
+                        <i class="fa-solid fa-bullseye feature-icon"></i>
+                        <h4>High Accuracy Prediction</h4>
+                        <p>Achieves superior prediction boundaries using a vectorized lexicon trained on real and fake records.</p>
+                    </div>
+                    <div class="feature-card glass-card">
+                        <i class="fa-solid fa-chart-pie feature-icon"></i>
+                        <h4>Confidence Score Analysis</h4>
+                        <p>Calculates explicit split probability metrics showing the exact real vs fake percentage ratio.</p>
+                    </div>
+                    <div class="feature-card glass-card">
+                        <i class="fa-solid fa-gauge-high feature-icon"></i>
+                        <h4>Fast Processing</h4>
+                        <p>Renders evaluations in milliseconds utilizing highly optimized matrix operations in Python and JS.</p>
+                    </div>
+                    <div class="feature-card glass-card">
+                        <i class="fa-solid fa-users feature-icon"></i>
+                        <h4>User-Friendly Interface</h4>
+                        <p>Clean dashboard design featuring responsive components and structured analytical layouts.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- News Analysis Section -->
+        <section id="analyze" class="section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Analyze News Article</h2>
+                    <p class="section-subtitle">Enter or paste article content below to run the Natural Language Processing and Machine Learning analysis.</p>
+                </div>
+
+                <div class="analysis-wrapper">
+                    <!-- Input Section -->
+                    <div class="analysis-card glass-card">
+                        <div class="card-header-accent">
+                            <span class="status-indicator live"></span>
+                            <span class="panel-title"><i class="fa-solid fa-keyboard icon-spacing"></i>Article Workspace</span>
+                        </div>
+                        <div class="textarea-container">
+                            <textarea id="article-input" placeholder="Paste News Article Here..." maxlength="5000"></textarea>
+                            <!-- Textarea Overlay Scanner (Shows during loading) -->
+                            <div class="scanner-overlay" id="scanner-overlay">
+                                <div class="scanning-line"></div>
+                                <div class="scanner-text"><i class="fa-solid fa-dna fa-spin icon-spacing"></i>VeriShield AI Analyzing Text...</div>
+                            </div>
+                        </div>
+                        <div class="analysis-card-footer">
+                            <span class="char-counter"><span id="char-count">0</span> / 5000 characters</span>
+                            <div class="analysis-actions">
+                                <button id="btn-clear" class="btn btn-text"><i class="fa-solid fa-trash-can icon-spacing"></i>Clear</button>
+                                <button id="btn-analyze" class="btn btn-primary"><i class="fa-solid fa-magnifying-glass-chart icon-spacing"></i>Analyze News</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Result Section -->
+                    <div class="result-card-container inactive" id="result-container">
+                        <div class="result-card glass-card">
+                            <div class="card-header-accent">
+                                <span class="panel-title"><i class="fa-solid fa-square-poll-vertical icon-spacing"></i>Prediction Results</span>
+                            </div>
+                            
+                            <div class="result-grid">
+                                <!-- Verdict Badge -->
+                                <div class="verdict-block text-center">
+                                    <div class="result-badge" id="result-badge">---</div>
+                                    <div class="confidence-label">Confidence Score</div>
+                                    <div class="gauge-container">
+                                        <div class="gauge-bar">
+                                            <div class="gauge-fill" id="gauge-fill"></div>
+                                        </div>
+                                        <span class="gauge-percentage" id="gauge-value">0%</span>
+                                    </div>
+                                    <div class="status-desc" id="status-desc">
+                                        Enter news and click Analyze.
+                                    </div>
+                                </div>
+
+                                <!-- Probability Chart -->
+                                <div class="chart-block text-center">
+                                    <span class="chart-title">Probability Split</span>
+                                    <div class="chart-container-inner">
+                                        <svg class="pie-chart-svg" viewBox="0 0 120 120">
+                                            <!-- Background circle -->
+                                            <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="14" />
+                                            <!-- Fake segment -->
+                                            <circle class="chart-segment segment-fake" id="segment-fake" cx="60" cy="60" r="50" fill="none" stroke="#ef4444" stroke-width="14" stroke-dasharray="314" stroke-dashoffset="314" transform="rotate(-90 60 60)" />
+                                            <!-- Real segment -->
+                                            <circle class="chart-segment segment-real" id="segment-real" cx="60" cy="60" r="50" fill="none" stroke="#10b981" stroke-width="14" stroke-dasharray="314" stroke-dashoffset="0" transform="rotate(-90 60 60)" />
+                                            <!-- Text in center -->
+                                            <text x="60" y="65" text-anchor="middle" fill="#ffffff" font-family="'Outfit', sans-serif" font-weight="600" font-size="12px" id="chart-center-text">VS</text>
+                                        </svg>
+                                    </div>
+                                    <div class="chart-legend">
+                                        <span class="legend-item"><span class="legend-dot color-real"></span> Real: <span id="legend-real-val">50%</span></span>
+                                        <span class="legend-item"><span class="legend-dot color-fake"></span> Fake: <span id="legend-fake-val">50%</span></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Analysis Details Card -->
+                            <div class="analysis-details-box">
+                                <h5><i class="fa-solid fa-circle-info icon-spacing"></i>Prediction Summary Card</h5>
+                                <p id="prediction-summary-text">
+                                    The system has not run a prediction yet. Enter news and click analyze to display linguistic report details.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology & Model Section (Merged and Redesigned) -->
+        <section id="tech-model" class="section-padding alt-bg">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Technology & Model</h2>
+                    <p class="section-subtitle">The algorithmic pipeline, technology stack, and machine learning models driving the VeriShield AI engine.</p>
+                </div>
+
+                <div class="tech-model-dashboard">
+                    <!-- Top Performance Showcase Bar -->
+                    <div class="accuracy-highlight-card glass-card">
+                        <div class="accuracy-highlight-content">
+                            <div class="accuracy-icon"><i class="fa-solid fa-trophy"></i></div>
+                            <div class="accuracy-text-box">
+                                <span class="accuracy-label">Evaluation Metric</span>
+                                <h3>Best Model Accuracy: <span class="accuracy-value">95%</span></h3>
+                            </div>
+                        </div>
+                        <p class="accuracy-desc">Logistic Regression combined with TF-IDF Vectorization yields the optimal decision boundary for our text feature distributions, outperforming Naive Bayes and Random Forest architectures during academic cross-validation runs.</p>
+                    </div>
+
+                    <!-- 3-Column Technical Layout -->
+                    <div class="tech-layout-grid">
+                        
+                        <!-- Col 1: Technologies Used -->
+                        <div class="tech-column glass-card">
+                            <div class="tech-column-header">
+                                <i class="fa-solid fa-layer-group"></i>
+                                <h3>Technologies Used</h3>
+                            </div>
+                            <div class="tech-list-grid">
+                                <div class="tech-item-mini" title="Python Language">
+                                    <i class="fa-brands fa-python"></i>
+                                    <span>Python</span>
+                                </div>
+                                <div class="tech-item-mini" title="Flask Microframework">
+                                    <i class="fa-solid fa-cubes"></i>
+                                    <span>Flask</span>
+                                </div>
+                                <div class="tech-item-mini" title="HTML5 Layout">
+                                    <i class="fa-brands fa-html5"></i>
+                                    <span>HTML5</span>
+                                </div>
+                                <div class="tech-item-mini" title="CSS3 Custom Design">
+                                    <i class="fa-brands fa-css3-alt"></i>
+                                    <span>CSS3</span>
+                                </div>
+                                <div class="tech-item-mini" title="JavaScript Frontend Logic">
+                                    <i class="fa-brands fa-js"></i>
+                                    <span>JavaScript</span>
+                                </div>
+                                <div class="tech-item-mini" title="Pandas Data Prep">
+                                    <i class="fa-solid fa-table"></i>
+                                    <span>Pandas</span>
+                                </div>
+                                <div class="tech-item-mini" title="NumPy Mathematics">
+                                    <i class="fa-solid fa-calculator"></i>
+                                    <span>NumPy</span>
+                                </div>
+                                <div class="tech-item-mini" title="Scikit-Learn ML Suite">
+                                    <i class="fa-solid fa-cogs"></i>
+                                    <span>Scikit-learn</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Col 2: Machine Learning Pipeline -->
+                        <div class="tech-column glass-card">
+                            <div class="tech-column-header">
+                                <i class="fa-solid fa-bars-staggered"></i>
+                                <h3>ML Pipeline</h3>
+                            </div>
+                            <ul class="pipeline-list">
+                                <li>
+                                    <span class="step-num">1</span>
+                                    <div class="step-details">
+                                        <h4>News Input</h4>
+                                        <p>Raw text is submitted to workspace container.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="step-num">2</span>
+                                    <div class="step-details">
+                                        <h4>Text Preprocessing</h4>
+                                        <p>Strips markup, symbols, and tokenizes strings.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="step-num">3</span>
+                                    <div class="step-details">
+                                        <h4>TF-IDF Vectorization</h4>
+                                        <p>Weights tokens by their cross-document relevance.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="step-num">4</span>
+                                    <div class="step-details">
+                                        <h4>Model Training</h4>
+                                        <p>Logistic Regression fits text parameters.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="step-num">5</span>
+                                    <div class="step-details">
+                                        <h4>Prediction</h4>
+                                        <p>Evaluates probability outputs of models.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="step-num">6</span>
+                                    <div class="step-details">
+                                        <h4>Classification Result</h4>
+                                        <p>Verdict and split ratings shown on dashboard.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Col 3: Algorithms Used -->
+                        <div class="tech-column glass-card">
+                            <div class="tech-column-header">
+                                <i class="fa-solid fa-gears"></i>
+                                <h3>Algorithms Used</h3>
+                            </div>
+                            <div class="algorithms-stack">
+                                <div class="algorithm-item-box">
+                                    <div class="alg-box-top">
+                                        <h5>Logistic Regression</h5>
+                                        <span class="acc-badge highlight-acc">Best (95%)</span>
+                                    </div>
+                                    <p>Computes binary outcome probabilities. Fits numerical TF-IDF feature matrices with high stability and speed.</p>
+                                </div>
+                                <div class="algorithm-item-box">
+                                    <div class="alg-box-top">
+                                        <h5>Naive Bayes</h5>
+                                        <span class="acc-badge">91.8% Acc</span>
+                                    </div>
+                                    <p>Applies probabilistic rules with feature independence. Operates fast on sparse text databases.</p>
+                                </div>
+                                <div class="algorithm-item-box">
+                                    <div class="alg-box-top">
+                                        <h5>Random Forest</h5>
+                                        <span class="acc-badge">93.4% Acc</span>
+                                    </div>
+                                    <p>Ensemble tree model that minimizes over-fitting by averaging outcomes across deciders.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fa-solid fa-shield-halved logo-icon"></i>
+                    <span>Veri<span class="highlight">Shield AI</span></span>
+                </div>
+                <p class="footer-desc">B.Tech CSE Mini Project - Fake News Detection using NLP and Machine Learning.</p>
+            </div>
+            
+            <div class="student-meta-box">
+                <h4>Project Submission Details</h4>
+                <table class="meta-table">
+                    <tr>
+                        <td><span class="label">Project Title:</span></td>
+                        <td>Fake News Detection Using Machine Learning</td>
+                    </tr>
+                    <tr>
+                        <td><span class="label">Developed By:</span></td>
+                        <td class="student-highlight">Sumera Fatima</td>
+                    </tr>
+                    <tr>
+                        <td><span class="label">Roll Number:</span></td>
+                        <td>23671A05E8</td>
+                    </tr>
+                    <tr>
+                        <td><span class="label">Class:</span></td>
+                        <td>CSE-C</td>
+                    </tr>
+                    <tr>
+                        <td><span class="label">College:</span></td>
+                        <td>JB Institute of Engineering and Technology</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 JB Institute of Engineering & Technology. All rights reserved.</p>
+                <div class="footer-decor">
+                    <span>CSE Mini Project Viva Presentation</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
